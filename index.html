@@ -297,6 +297,7 @@
       <button class="filter-btn" onclick="setFilter('Health')">🏃 Health</button>
       <button class="filter-btn" onclick="setFilter('Study')">📚 Study</button>
       <button class="filter-btn" onclick="setFilter('Personal')">⭐ Personal</button>
+      <button class="filter-btn" style="border-color:#e74c3c; color:#e74c3c;" onclick="resetAll()">🗑 Reset All</button>
     </div>
   </div>
 
@@ -360,6 +361,14 @@
   function deleteHabit(id) {
     if (!confirm('Delete this habit?')) return;
     habits = habits.filter(h => h.id !== id);
+    save();
+    render();
+  }
+
+  function resetAll() {
+    if (!confirm('Reset ALL habits and progress? This cannot be undone.')) return;
+    habits = [];
+    localStorage.removeItem('habitTrackerPro');
     save();
     render();
   }
