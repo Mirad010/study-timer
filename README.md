@@ -3,7 +3,7 @@
 A professional daily habit tracking tool built with vanilla JavaScript.
 
 ## Live Site
-[Open Habit Tracker](https://mirad010.github.io/study-timer)
+[Open Habit Tracker](https://mirad010.github.io/habit-tracker/)
 
 ## What it does
 - Add habits with categories (Health, Study, Personal)
